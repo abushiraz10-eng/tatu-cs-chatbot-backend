@@ -1,0 +1,18 @@
+{
+  "name": "tatu-cs-chatbot-backend",
+  "version": "1.0.0",
+  "description": "Express backend for the TaTU CS Chatbot, powered by Gemini",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "@google/genai": "^2.0.0",
+    "cors": "^2.8.5",
+    "express": "^4.19.2"
+  }
+}
